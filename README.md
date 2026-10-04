@@ -1,6 +1,6 @@
 # Project Oracle
 
-Project Oracle is a web prototype for urban flood preparedness and infrastructure planning. It brings flood risk, infrastructure, budget, policy, mitigation, and evidence-based decision support into one workspace.
+Project Oracle is a neuro-symbolic, GraphRAG-based decision-support system for urban flood preparedness and infrastructure planning. It brings flood risk, infrastructure, budget, policy, mitigation, and evidence-based decision support into one workspace.
 
 ## Features
 
